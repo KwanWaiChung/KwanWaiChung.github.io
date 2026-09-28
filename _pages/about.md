@@ -18,7 +18,7 @@ My research interests are primarily in NLP and machine learning. Currently, I'm 
 
 [SCOPE: Self-Play via Co-Evolving Policies for Open-Ended Tasks](https://arxiv.org/abs/2605.31433)\
 **Wai-Chung Kwan**, Aryo Pradipta Gema, Joshua Ong Jun Leang, and Pasquale Minervini.\
-Preprint (2026). \[[code](https://github.com/EdinburghNLP/SCOPE)\] \[[project page](https://edinburghnlp.github.io/scope/)\] \[[models](https://huggingface.co/collections/wckwan/scope)\] \[[W&B logs](https://wandb.ai/cyruskwan/SCOPE/table)\]
+NeurIPS 2026. \[[code](https://github.com/EdinburghNLP/SCOPE)\] \[[project page](https://edinburghnlp.github.io/scope/)\] \[[models](https://huggingface.co/collections/wckwan/scope)\] \[[W&B logs](https://wandb.ai/cyruskwan/SCOPE/table)\]
 
 [OpenSIR: Open-Ended Self-Improving Reasoner](https://arxiv.org/abs/2511.00602)\
 **Wai-Chung Kwan**, Joshua Ong Jun Leang, Pavlos Vougiouklis, Jeff Z. Pan, Marco Valentino, and Pasquale Minervini.\
