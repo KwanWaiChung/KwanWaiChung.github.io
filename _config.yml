@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Wai-Chung Kwan"
 title_separator          : "-"
 name                     : &name "Cyrus Wai-Chung Kwan"
-description              : &description "PhD candidate in CUHK"
+description              : &description "Postdoc at the University of Edinburgh"
 url                      : "https://kwanwaichung.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "KwanWaiChung/KwanWaiChung.github.io"
@@ -82,8 +82,8 @@ analytics:
 author:
   name             : &name ""
   avatar           : "https://kwanwaichung.github.io/images/personal_pic.png"
-  bio              : "PhD Candidate at CUHK"
-  location         : "Hong Kong"
+  bio              : "Postdoc at the University of Edinburgh"
+  location         : "Edinburgh, UK"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=77Lyt1cAAAAJ&hl=en"
